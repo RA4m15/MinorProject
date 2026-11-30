@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #5c4cb3;
+  --color-primary-container: #7565ce;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #fffbff;
+  --color-primary-fixed: #e5deff;
+  --color-primary-fixed-dim: #c8bfff;
+  --color-on-primary-fixed: #1a0063;
+  --color-on-primary-fixed-variant: #46359c;
+  --color-inverse-primary: #c8bfff;
+
+  --color-secondary: #066b57;
+  --color-secondary-container: #a0f3d9;
+  --color-secondary-fixed: #a0f3d9;
+  --color-secondary-fixed-dim: #84d6be;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #14715d;
+  --color-on-secondary-fixed: #002019;
+  --color-on-secondary-fixed-variant: #005141;
+
+  --color-tertiary: #5d5490;
+  --color-tertiary-container: #766caa;
+  --color-tertiary-fixed: #e6deff;
+  --color-tertiary-fixed-dim: #c9beff;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #fffbff;
+  --color-on-tertiary-fixed: #1c104b;
+  --color-on-tertiary-fixed-variant: #483e79;
+
+  --color-surface: #faf9fe;
+  --color-surface-bright: #faf9fe;
+  --color-surface-dim: #dad9de;
+  --color-surface-variant: #e3e2e7;
+  --color-surface-tint: #5e4eb6;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f3f8;
+  --color-surface-container: #eeedf2;
+  --color-surface-container-high: #e8e7ec;
+  --color-surface-container-highest: #e3e2e7;
+  --color-on-surface: #1a1c1f;
+  --color-on-surface-variant: #484552;
+  --color-inverse-surface: #2f3034;
+  --color-inverse-on-surface: #f1f0f5;
+
+  --color-background: #faf9fe;
+  --color-on-background: #1a1c1f;
+
+  --color-outline: #797583;
+  --color-outline-variant: #c9c4d4;
+
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  user-select: none;
+}
+
+@keyframes lumi-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-16px) rotate(1.5deg);
+  }
+}
+
+@keyframes lumi-pulse-ring {
+  0%, 100% {
+    transform: scale(0.95);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.09);
+    opacity: 0.25;
+  }
+}
+
+@keyframes lumi-blink {
+  0%, 90%, 100% {
+    transform: scaleY(1);
+  }
+  95% {
+    transform: scaleY(0.1);
+  }
+}
+
+@keyframes lumi-orbit-1 {
+  0% {
+    transform: rotate(0deg) translateX(190px) rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg) translateX(190px) rotate(-360deg);
+  }
+}
+
+@keyframes lumi-orbit-2 {
+  0% {
+    transform: rotate(180deg) translateX(160px) rotate(-180deg);
+  }
+  100% {
+    transform: rotate(540deg) translateX(160px) rotate(-540deg);
+  }
+}
+
+@keyframes lumi-spark-twinkle {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.28) rotate(45deg);
+    opacity: 1;
+  }
+}
+
+@keyframes lumi-eq-bar {
+  0%, 100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1.15);
+  }
+}
+
+.lumi-mascot-float {
+  animation: lumi-float 4.5s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.lumi-orbit-1 {
+  animation: lumi-orbit-1 12s linear infinite;
+  transform-origin: 300px 300px;
+}
+
+.lumi-orbit-2 {
+  animation: lumi-orbit-2 9s linear infinite;
+  transform-origin: 300px 300px;
+}
+
+.lumi-pulse-ring {
+  animation: lumi-pulse-ring 4s ease-in-out infinite;
+  transform-origin: 300px 300px;
+}
+
+.lumi-eye-blink {
+  animation: lumi-blink 3.5s infinite;
+}
+
+.lumi-spark-twinkle {
+  animation: lumi-spark-twinkle 2.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lumi-mascot-float,
+  .lumi-orbit-1,
+  .lumi-orbit-2,
+  .lumi-pulse-ring,
+  .lumi-eye-blink,
+  .lumi-spark-twinkle {
+    animation: none !important;
+  }
+}

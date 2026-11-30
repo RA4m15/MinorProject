@@ -8,10 +8,9 @@ interface GenerateOptions {
 }
 
 const CANDIDATE_MODELS = [
-  'gemini-3.5-flash',
-  'gemini-3.5-flash-lite',
-  'gemini-3.7-flash',
-  'gemini-2.5-flash-lite',
+  'gemini-3.5-flash-lite', // Ultra-low latency (~600ms - 1s, designed for voice/chat)
+  'gemini-3.1-flash-lite', // Rapid fallback (~1.5s)
+  'gemini-3.5-flash',      // General fallback
 ];
 
 /**
@@ -99,6 +98,7 @@ Speech Synthesis Guidelines:
         headers: {
           'Content-Type': 'application/json',
         },
+        signal: AbortSignal.timeout(4500),
         body: JSON.stringify({
           systemInstruction: {
             parts: [{ text: systemInstruction }],
@@ -106,7 +106,7 @@ Speech Synthesis Guidelines:
           contents,
           generationConfig: {
             temperature: 0.7,
-            maxOutputTokens: 250,
+            maxOutputTokens: 200,
           },
         }),
       });

@@ -97,9 +97,9 @@ export async function speakWithElevenLabs(
 ): Promise<boolean> {
   const envKey = (import.meta as any).env?.VITE_ELEVENLABS_API_KEY;
   const apiKey = config.apiKey || envKey;
-  // Default to multilingual voice with natural/multilingual cadence rather than British Alice
+  // Default to fast low-latency turbo model with natural/multilingual cadence rather than British Alice
   const voiceId = config.voiceId || 'EXAVITQu4vr4xnSDxMaL'; // Sarah (Multilingual)
-  const modelId = config.modelId || 'eleven_multilingual_v2';
+  const modelId = config.modelId || 'eleven_turbo_v2_5';
 
   if (!apiKey) {
     return false;
@@ -118,6 +118,7 @@ export async function speakWithElevenLabs(
         'Content-Type': 'application/json',
         Accept: 'audio/mpeg',
       },
+      signal: AbortSignal.timeout(5000),
       body: JSON.stringify({
         text,
         model_id: modelId,
