@@ -380,6 +380,13 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
     );
   };
 
+  // Block interaction feedback (Lumi can react playfully to mining / swords)
+  const handleBlockInteract = (name: string, action: string) => {
+    playSensoryTone('tap', sensoryPrefs);
+    setMascotMood('surprised');
+    setTimeout(() => setMascotMood('happy'), 1500);
+  };
+
   // Toggle Listening
   const toggleListening = () => {
     playSensoryTone('tap', sensoryPrefs);
@@ -402,10 +409,11 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
 
   return (
     <div className="relative min-h-screen bg-surface font-sans text-on-surface flex flex-col selection:bg-secondary-container selection:text-on-secondary-fixed">
-      {/* Spatial 3D Glassmorphic Background Objects & Interactive Parallax */}
+      {/* Spatial 3D Glassmorphic Background Objects & Interactive Parallax with Minecraft Blocks/Tools */}
       <SpatialBackground
         reducedMotion={sensoryPrefs.reducedMotion}
         isSpeaking={mascotMood === 'speaking'}
+        onBlockInteract={handleBlockInteract}
       />
 
       {/* Essential Top Bar */}
