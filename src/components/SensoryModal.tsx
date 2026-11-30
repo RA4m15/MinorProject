@@ -231,11 +231,11 @@ export const SensoryModal: React.FC<SensoryModalProps> = ({
             </button>
           </div>
 
-          {/* Google Gemini AI Intelligence Key */}
+          {/* Lumi Intelligence Engine Key */}
           <div className="rounded-2xl bg-surface-container-low p-4 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-semibold text-on-surface">Gemini AI Intelligence</span>
-              <span className="text-[11px] text-secondary font-medium">Gemini 3.5 Flash Active</span>
+              <span className="text-xs font-semibold text-on-surface">Lumi Intelligence Engine</span>
+              <span className="text-[11px] text-secondary font-medium">Lumi Neural Core Active</span>
             </div>
             <div className="relative flex items-center">
               <input
@@ -256,7 +256,7 @@ export const SensoryModal: React.FC<SensoryModalProps> = ({
               </button>
             </div>
             <p className="text-[10px] text-on-surface-variant">
-              Generates empathetic answers in Hindi and Indian English before ElevenLabs converts them to speech.
+              Powers Lumi's natural, empathetic answers in Hindi and Indian English before voice synthesis.
             </p>
           </div>
 

@@ -198,7 +198,7 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
     playSensoryTone('success', sensoryPrefs);
     setInputQuery('');
     setMascotMood('thinking');
-    setMascotStatus(sensoryPrefs.speechLanguage === 'hi' ? 'सोच रहा हूँ...' : 'Thinking with Gemini...');
+    setMascotStatus(isHindiMode ? 'Lumi सोच रहा है...' : 'Lumi is thinking...');
 
     const lower = query.toLowerCase();
 
@@ -274,14 +274,14 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
       // 3. Render answer
       setSpeechText(geminiReply);
 
-      // 4. ElevenLabs converts Gemini's answer directly into speech
+      // 4. ElevenLabs converts Lumi's response directly into speech
       const isReplyHindi = /[\u0900-\u097F]/.test(geminiReply) || currentLang === 'hi';
       speakLumiLine(
         geminiReply,
         sensoryPrefs,
         () => {
           setMascotMood('speaking');
-          setMascotStatus(isReplyHindi ? 'बोल रहा हूँ...' : 'Speaking...');
+          setMascotStatus(isReplyHindi ? 'Lumi जवाब दे रहा है...' : 'Lumi is answering...');
         },
         () => {
           setMascotMood('happy');
@@ -444,6 +444,29 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
 
           {/* Speech Response Bubble */}
           <div className="w-full mt-3 bg-surface-container-lowest rounded-2xl p-4 sm:p-5 shadow-sm border border-outline-variant/30 relative">
+            {/* Lumi Response Identity Header */}
+            <div className="flex items-center gap-1.5 mb-2 text-xs font-semibold text-primary">
+              <span
+                className={`w-2 h-2 rounded-full bg-primary ${
+                  mascotMood === 'thinking'
+                    ? 'animate-ping'
+                    : mascotMood === 'speaking'
+                    ? 'animate-pulse'
+                    : ''
+                }`}
+              />
+              <span>
+                {mascotMood === 'thinking'
+                  ? isHindiMode
+                    ? 'Lumi सोच रहा है...'
+                    : 'Lumi is thinking...'
+                  : mascotMood === 'speaking'
+                  ? isHindiMode
+                    ? 'Lumi जवाब दे रहा है...'
+                    : 'Lumi answering'
+                  : 'Lumi'}
+              </span>
+            </div>
             <p className="text-sm sm:text-base leading-relaxed text-on-surface">{speechText}</p>
 
             {/* Quick Actions */}
