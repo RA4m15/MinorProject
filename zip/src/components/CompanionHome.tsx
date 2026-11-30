@@ -2,6 +2,14 @@ import React, { useState, useRef, useCallback, useEffect } from 'react';
 import { SensoryPreferences, SpeechLanguage, UserSession } from '../types';
 import { LumiMascot, MascotMood } from './LumiMascot';
 import { SpatialBackground } from './SpatialBackground';
+import { NavigationSection, NavTab } from './NavigationSection';
+import {
+  AppointmentsModal,
+  ServicesModal,
+  NoticesModal,
+  MoreModal,
+  CallReceptionModal,
+} from './NavigationModals';
 import { playSensoryTone, speakLumiLine } from '../utils/sensoryAudio';
 import { generateGeminiResponse } from '../utils/geminiApi';
 
@@ -73,6 +81,12 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
   const [inputQuery, setInputQuery] = useState('');
   const [showProfileMenu, setShowProfileMenu] = useState(false);
   const [history, setHistory] = useState<Array<{ role: 'user' | 'model'; text: string }>>([]);
+
+  // Navigation and Action Modals State
+  const [activeNavTab, setActiveNavTab] = useState<NavTab>('home');
+  const [activeNavModal, setActiveNavModal] = useState<NavTab | 'call' | null>(null);
+  const [mobileNavOpen, setMobileNavOpen] = useState(false);
+  const [unreadNoticesCount, setUnreadNoticesCount] = useState(2);
 
   const currentLang: SpeechLanguage = sensoryPrefs.speechLanguage || 'auto';
   const isHindiMode = currentLang === 'hi';
@@ -307,6 +321,65 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
     }
   };
 
+  // Handler for navigation item selection
+  const handleNavSelect = (tab: NavTab) => {
+    setActiveNavTab(tab);
+    setMobileNavOpen(false);
+    playSensoryTone('tap', sensoryPrefs);
+    if (tab === 'home') {
+      setActiveNavModal(null);
+    } else {
+      setActiveNavModal(tab);
+    }
+  };
+
+  // Handler for Call Reception trigger
+  const handleCallReception = () => {
+    playSensoryTone('success', sensoryPrefs);
+    setMobileNavOpen(false);
+    setActiveNavModal('call');
+    // Lumi vocal confirmation
+    speakLumiLine(
+      isHindiMode
+        ? 'रिसेप्शन डेस्क से संपर्क किया जा रहा है। कृपया प्रतीक्षा करें।'
+        : 'Connecting you to the reception desk now. Please hold.',
+      sensoryPrefs,
+      () => {
+        setMascotMood('speaking');
+        setMascotStatus(isHindiMode ? 'कॉल कनेक्ट हो रहा है...' : 'Connecting call...');
+      },
+      () => {
+        setMascotMood('happy');
+        setMascotStatus('');
+      }
+    );
+  };
+
+  // Direct ask Lumi from modal
+  const handleAskLumiFromModal = (promptText: string) => {
+    setInputQuery(promptText);
+    setTimeout(() => {
+      handleSendMessage();
+    }, 100);
+  };
+
+  // Read notice aloud
+  const handleReadNoticeAloud = (noticeContent: string) => {
+    setSpeechText(noticeContent);
+    speakLumiLine(
+      noticeContent,
+      sensoryPrefs,
+      () => {
+        setMascotMood('speaking');
+        setMascotStatus('Reading notice...');
+      },
+      () => {
+        setMascotMood('happy');
+        setMascotStatus('');
+      }
+    );
+  };
+
   // Toggle Listening
   const toggleListening = () => {
     playSensoryTone('tap', sensoryPrefs);
@@ -338,10 +411,24 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
       {/* Essential Top Bar */}
       <header className="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant/20">
         <div className="h-14 max-w-4xl mx-auto px-4 flex items-center justify-between">
-          {/* Logo */}
-          <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-primary" />
-            <span className="text-base font-bold text-on-surface tracking-tight">Lumi</span>
+          {/* Logo & Mobile Menu Toggle */}
+          <div className="flex items-center gap-2.5">
+            {/* Mobile Nav Toggle */}
+            <button
+              type="button"
+              onClick={() => setMobileNavOpen(!mobileNavOpen)}
+              className="lg:hidden w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors cursor-pointer"
+              title="Toggle Menu"
+            >
+              <span className="material-symbols-outlined text-xl">
+                {mobileNavOpen ? 'close' : 'menu'}
+              </span>
+            </button>
+
+            <div className="flex items-center gap-2">
+              <span className="w-2.5 h-2.5 rounded-full bg-primary" />
+              <span className="text-base font-bold text-on-surface tracking-tight">Lumi</span>
+            </div>
           </div>
 
           {/* Right Controls */}
@@ -597,6 +684,70 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
           </form>
         </div>
       </main>
+
+      {/* Desktop Left-Floating Navigation & Urgent Help Section */}
+      <NavigationSection
+        activeTab={activeNavTab}
+        onSelectTab={handleNavSelect}
+        onCallReception={handleCallReception}
+        unreadNoticesCount={unreadNoticesCount}
+        className="hidden lg:flex fixed left-6 top-20 z-30"
+      />
+
+      {/* Mobile Drawer Navigation (visible when toggled via mobile menu button) */}
+      {mobileNavOpen && (
+        <div
+          className="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm lg:hidden flex justify-start p-4 animate-fade-in"
+          onClick={() => setMobileNavOpen(false)}
+        >
+          <div
+            className="w-72 max-w-[85vw] h-full flex flex-col justify-start pt-14"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <NavigationSection
+              activeTab={activeNavTab}
+              onSelectTab={handleNavSelect}
+              onCallReception={handleCallReception}
+              unreadNoticesCount={unreadNoticesCount}
+              className="w-full"
+            />
+          </div>
+        </div>
+      )}
+
+      {/* Interactive Workable Navigation Modals */}
+      <AppointmentsModal
+        isOpen={activeNavModal === 'appointments'}
+        onClose={() => setActiveNavModal(null)}
+        onAskLumi={handleAskLumiFromModal}
+      />
+
+      <ServicesModal
+        isOpen={activeNavModal === 'services'}
+        onClose={() => setActiveNavModal(null)}
+        onAskLumi={handleAskLumiFromModal}
+      />
+
+      <NoticesModal
+        isOpen={activeNavModal === 'notices'}
+        onClose={() => {
+          setActiveNavModal(null);
+          setUnreadNoticesCount(0);
+        }}
+        onReadAloud={handleReadNoticeAloud}
+      />
+
+      <MoreModal
+        isOpen={activeNavModal === 'more'}
+        onClose={() => setActiveNavModal(null)}
+        onSelectOption={(_title, prompt) => handleAskLumiFromModal(prompt)}
+      />
+
+      <CallReceptionModal
+        isOpen={activeNavModal === 'call'}
+        onClose={() => setActiveNavModal(null)}
+        onLumiPrompt={handleAskLumiFromModal}
+      />
     </div>
   );
 };
