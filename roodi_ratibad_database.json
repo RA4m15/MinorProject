@@ -1,0 +1,1710 @@
+{
+  "schema_version": "1.3",
+  "database_name": "SISTec Ratibad Campus (SISTec-E & SISTec-R) Master Virtual Receptionist Database",
+  "campus_scope": "Ratibad Campus ONLY (SISTec-E and SISTec-R). Gandhi Nagar campus is excluded.",
+  "last_updated": "2026-12-03",
+  "campus_profile": {
+    "campus_name": "SISTec Ratibad Campus",
+    "colleges_on_campus": [
+      "Sagar Institute of Science, Technology and Engineering (SISTec-E)",
+      "Sagar Institute of Science, Technology and Research (SISTec-R)",
+      "Sagar Institute of Pharmacy and Technology - Ratibad (SIPTec-R)"
+    ],
+    "parent_group": "Sagar Group of Institutions (SGI)",
+    "address": "Sikandrabad, Near Ratibad, Bhadbhada Road, Bhopal, Madhya Pradesh 462044",
+    "distances_and_connectivity": {
+      "rani_kamlapati_habibganj_railway_station_km": 18,
+      "isbt_rani_kamlapati_km": 19.5,
+      "isbt_travel_time_note": "Approximately 40-minute ride from ISBT Rani Kamlapati",
+      "bhopal_junction_km": 20,
+      "raja_bhoj_airport_km": 30,
+      "local_transport": "College bus fleet across Bhopal and nearby towns (up to Ichhawar, Ashta, and Narmadapuram/Hoshangabad), plus public transport and Ola, Uber, and Rapido."
+    },
+    "shared_leadership": [
+      {
+        "name": "Mr. Sudhir Kumar Agrawal",
+        "designation": "Founder & Chairman, Sagar Group"
+      },
+      {
+        "name": "Mr. Siddharth Sudhir Agrawal",
+        "designation": "Managing Director, Sagar Group"
+      }
+    ],
+    "shared_contacts": {
+      "reception_phones": [
+        "+91 8871999122",
+        "+91 7389609155"
+      ],
+      "admission_and_placement_phone": "+91 9109975760",
+      "admission_enquiry_note": "For queries related to Campus, Fee Structure, and Admission Procedure, call +91 9109975760 or email admissions@sistec.ac.in.",
+      "admissions_email": "admissions@sistec.ac.in",
+      "placements_email": "grouphead.crm@sistec.ac.in",
+      "sistece_exam_cell_email": "sistece.examcell@sistec.ac.in",
+      "sistecr_exam_cell_email": "sistecr.examcell@sistec.ac.in"
+    },
+    "group_established_year": 2007,
+    "managing_society": "Shri Agrawal Educational & Welfare Society",
+    "vision": "To become an institution of excellence in Science & Technology.",
+    "mission": "To prioritize students and provide them with a holistic education.",
+    "sagar_group_enterprises": [
+      "The Sagar",
+      "Agrawal Builders",
+      "Sagar Public School",
+      "Sagar Manufacturers",
+      "Abhay Sagar Foundation",
+      "Sagar Vidya Niketan",
+      "Sagar Nutriments",
+      "Sagar Multispeciality Hospital"
+    ],
+    "source_urls": [
+      "https://www.sistec.ac.in/contact",
+      "https://www.sistece.ac.in/contact",
+      "https://www.sistecr.ac.in/contact"
+    ]
+  },
+  "institutes": {
+    "SISTec-E": {
+      "full_name": "Sagar Institute of Science, Technology and Engineering",
+      "short_name": "SISTec-E",
+      "website": "https://www.sistece.ac.in/",
+      "affiliation": "Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal",
+      "approval": "AICTE",
+      "principal": {
+        "name": "Dr. Abhishek Choubey",
+        "designation": "Principal, SISTec-E"
+      },
+      "exam_cell_email": "sistece.examcell@sistec.ac.in",
+      "programmes_offered": {
+        "undergraduate": [
+          {
+            "code": "CSE",
+            "department": "Computer Science and Engineering",
+            "degree": "B.Tech.",
+            "duration_years": 4,
+            "intake": 60
+          },
+          {
+            "code": "CSE-IoT",
+            "department": "CSE with Internet of Things",
+            "degree": "B.Tech.",
+            "duration_years": 4,
+            "intake": 60
+          },
+          {
+            "code": "EE",
+            "department": "Electrical Engineering",
+            "degree": "B.Tech.",
+            "duration_years": 4,
+            "intake": 60
+          },
+          {
+            "code": "ECE",
+            "department": "Electronics and Communication Engineering",
+            "degree": "B.Tech.",
+            "duration_years": 4,
+            "intake": 60
+          },
+          {
+            "code": "ME",
+            "department": "Mechanical Engineering",
+            "degree": "B.Tech.",
+            "duration_years": 4,
+            "intake": 60
+          }
+        ],
+        "postgraduate": [
+          {
+            "code": "MTECH-PS",
+            "specialization": "Power Systems",
+            "degree": "M.Tech.",
+            "duration_years": 2,
+            "intake": 18
+          }
+        ]
+      },
+      "overview": "A highly regarded engineering college at Ratibad Campus providing industry-oriented technical education for the overall academic development of budding engineers.",
+      "department_heads_official_directory": [
+        {
+          "name": "Mr. Arvind Kumar Jain",
+          "designation": "Assistant Professor & HOD, CSE - Internet of Things (IoT)",
+          "department": "CSE-IoT",
+          "qualifications_and_experience": "M.Tech (CSE), 13+ years academic and 3 years industry experience (joined Sagar Group Aug 2011)",
+          "source_url": "https://www.sistece.ac.in/internet-of-things"
+        },
+        {
+          "name": "Dr. Ashish K. Singhal",
+          "designation": "Associate Professor & HOD, Electrical Engineering (EE)",
+          "department": "EE",
+          "qualifications_and_experience": "Ph.D., M.E., B.E., 15+ years experience",
+          "source_url": "https://www.sistece.ac.in/electrical-engineering"
+        },
+        {
+          "name": "Mr. Ajit Kumar Shrivastava",
+          "designation": "Associate Professor & HOD, Computer Science & Engineering (CSE)",
+          "department": "CSE",
+          "official_email": "sistecr.hodcse@sistec.ac.in",
+          "qualifications_and_experience": "21+ years teaching experience",
+          "source_url": "https://www.sistece.ac.in/computer-science-engineering"
+        },
+        {
+          "name": "Mr. Harvinder Singh Saluja",
+          "designation": "Associate Professor & HOD, Electronics & Communication Engineering (ECE)",
+          "department": "ECE",
+          "official_email": "sistecr.hodec@sistec.ac.in",
+          "qualifications_and_experience": "M.Tech (Digital Communication), 16+ years academic & research experience",
+          "source_url": "https://www.sistece.ac.in/electronics-communication-engineering"
+        },
+        {
+          "name": "Mr. Kshitij Yugbodh",
+          "designation": "HOD, Mechanical Engineering (ME)",
+          "department": "ME",
+          "official_email": "sistecr.hodme@sistec.ac.in",
+          "source_url": "https://www.sistecr.ac.in/"
+        }
+      ]
+    },
+    "SISTec-R": {
+      "full_name": "Sagar Institute of Science, Technology and Research",
+      "short_name": "SISTec-R",
+      "established": 2009,
+      "campus_area": "7.5 acres, Sikandrabad, Ratibad, Bhopal",
+      "website": "https://www.sistecr.ac.in/",
+      "affiliation": [
+        "RGPV, Bhopal (B.Tech. & M.Tech.)",
+        "Barkatullah University, Bhopal (BBA)"
+      ],
+      "approval_and_accreditation": [
+        "AICTE",
+        "NBA"
+      ],
+      "principal": {
+        "name": "Dr. Jyoti Deshmukh",
+        "designation": "Principal, SISTec-R",
+        "official_email": "principal.sistecr@sistec.ac.in"
+      },
+      "exam_cell_email": "sistecr.examcell@sistec.ac.in",
+      "programmes_offered": {
+        "undergraduate": [
+          {
+            "code": "CE",
+            "department": "Civil Engineering",
+            "degree": "B.Tech.",
+            "duration_years": 4,
+            "intake": 60
+          },
+          {
+            "code": "CSE",
+            "department": "Computer Science and Engineering",
+            "degree": "B.Tech.",
+            "duration_years": 4,
+            "intake": 240
+          },
+          {
+            "code": "CSE-AIML",
+            "department": "CSE with Artificial Intelligence & Machine Learning",
+            "degree": "B.Tech.",
+            "duration_years": 4,
+            "intake": 120
+          },
+          {
+            "code": "ECE",
+            "department": "Electronics and Communication Engineering",
+            "degree": "B.Tech.",
+            "duration_years": 4,
+            "intake": 60
+          },
+          {
+            "code": "ME",
+            "department": "Mechanical Engineering",
+            "degree": "B.Tech.",
+            "duration_years": 4,
+            "intake": 60
+          },
+          {
+            "code": "BBA",
+            "department": "Management Studies",
+            "degree": "BBA",
+            "duration_years": 3,
+            "intake": 120
+          }
+        ],
+        "postgraduate": [
+          {
+            "code": "MTECH-CSE",
+            "specialization": "Computer Science & Engineering",
+            "degree": "M.Tech.",
+            "duration_years": 2,
+            "intake": 18
+          },
+          {
+            "code": "MTECH-CTM",
+            "specialization": "Construction Technology & Management",
+            "degree": "M.Tech.",
+            "duration_years": 2,
+            "intake": 18
+          }
+        ]
+      },
+      "department_heads_official_directory": [
+        {
+          "name": "Mr. Ajit Kumar Shrivastava",
+          "designation": "HOD, CSE",
+          "department": "CSE",
+          "official_email": "sistecr.hodcse@sistec.ac.in"
+        },
+        {
+          "name": "Mr. Harvinder Singh Saluja",
+          "designation": "HOD, ECE",
+          "department": "ECE",
+          "official_email": "sistecr.hodec@sistec.ac.in"
+        },
+        {
+          "name": "Mr. Kshitij Yugbodh",
+          "designation": "HOD, ME",
+          "department": "ME",
+          "official_email": "sistecr.hodme@sistec.ac.in"
+        },
+        {
+          "name": "Dr. Swajit Singh Goud",
+          "designation": "HOD, CE",
+          "department": "CE",
+          "official_email": "sistecr.hodce@sistec.ac.in"
+        },
+        {
+          "name": "Dr. Sarika Jain",
+          "designation": "Professor & Head, Basic Science (First Year)",
+          "department": "First Year",
+          "official_email": "sistec.hodfirstyear@sistec.ac.in"
+        },
+        {
+          "name": "Ms. Khushbu Agarwal",
+          "designation": "Assistant Professor & HOD, BBA (Management Studies)",
+          "department": "BBA",
+          "source_url": "https://sistec.ac.in/faculties"
+        }
+      ],
+      "overview": "A multi-disciplinary research hub at Ratibad Campus with distinguished industrial tie-ups promoting industry-academic interface and a spirit of innovation among students."
+    },
+    "SIPTec-R": {
+      "full_name": "Sagar Institute of Pharmacy and Technology - Ratibad",
+      "short_name": "SIPTec-R",
+      "campus": "Ratibad Campus, Bhopal",
+      "overview": "A premier pharmacy college at Ratibad Campus focused on practical laboratory training and pharmaceutical studies.",
+      "source_url": "https://www.sistec.ac.in/contact"
+    }
+  },
+  "admissions": {
+    "counseling_authority": "Directorate of Technical Education (DTE), Bhopal (MP Online Counseling)",
+    "entrance_pathways": [
+      "JEE Main (jeemain.nta.ac.in) via MP DTE Online Counseling",
+      "Direct Admission via College Level Counseling (CLC) based on 12th board results",
+      "Direct Second Year B.Tech. (Lateral Entry for Diploma holders)",
+      "M.Tech. (GATE / DTE counseling; sponsored seats at institute level)",
+      "BBA at SISTec-R (under Barkatullah University norms)"
+    ],
+    "btech_eligibility": {
+      "subjects": "10+2 with Physics and Chemistry as main subjects and Mathematics/Biology/Biotechnology as an optional subject",
+      "mp_general_min_percent": 45,
+      "mp_sc_st_min_percent": 40,
+      "other_state_min_percent": 45
+    },
+    "dte_counseling_steps": [
+      "Online Registration",
+      "Document Verification",
+      "Online Preference/Choice Filling and Part Payment of Tuition Fee",
+      "Online Allotment",
+      "Reporting, Document Verification, and Admission at SISTec Ratibad Campus"
+    ]
+  },
+  "ratibad_campus_facilities": [
+    {
+      "id": "fac_buildings",
+      "name": "Academic Infrastructure & Auditoriums",
+      "summary": "Dedicated academic blocks for SISTec-E and SISTec-R, Vikram Auditorium, Kalpana Chawla Centre, AV Halls, Conference Rooms, Computer Centre, and Cafeteria.",
+      "source_url": "https://www.sistecr.ac.in/programmes-offered"
+    },
+    {
+      "id": "fac_library",
+      "name": "Central Library",
+      "summary": "Houses 30,000+ books and documents across engineering, basic sciences, and management, 60+ national and international journals, competitive exam materials, magazines, CD-DVDs, and minor/major project reports.",
+      "source_url": "https://sistece.ac.in/facilities"
+    },
+    {
+      "id": "fac_hostel_mess",
+      "name": "Hostel, Mess, Staff Quarters & Guest House",
+      "summary": "Separate on-campus boys and girls hostels with beds, mattresses, study tables, wardrobes, 24-hour water supply, and Wi-Fi. College-managed vegetarian mess serves 4 nutritious meals daily (breakfast, lunch, snacks, dinner); day scholars and guests can also avail mess meals at nominal charge.",
+      "source_url": "https://sistece.ac.in/facilities"
+    },
+    {
+      "id": "fac_wifi",
+      "name": "24x7 Wi-Fi Campus",
+      "summary": "Campus-wide and hostel Wi-Fi over a 100/50 Mbps FiberNet leased line with D-Link Access Points, safe-search filtering, and individual student login credentials.",
+      "source_url": "https://sistece.ac.in/facilities"
+    },
+    {
+      "id": "fac_transport",
+      "name": "College Bus Transport",
+      "summary": "Dedicated fleet of buses covering major residential routes across Bhopal and nearby areas extending up to Ichhawar, Ashta, and Narmadapuram (Hoshangabad).",
+      "source_url": "https://www.sistecr.ac.in/facilities/transport"
+    },
+    {
+      "id": "fac_coe",
+      "name": "Centres of Excellence (Ratibad Campus)",
+      "summary": "7 Centres of Excellence: Artificial Intelligence & Cloud Computing (Supported by Zarthi), Data Analytics, IoT & Measurement Science, Semiconductor Technology, Sustainable Construction Material, Soft Skills & Automotive Skills Development, and Farm Machinery.",
+      "source_url": "https://www.sistecr.ac.in/"
+    },
+    {
+      "id": "fac_clubs",
+      "name": "Clubs, Professional Chapters & Entrepreneurship Cells",
+      "summary": "Active clubs and chapters include Drone & Robotics Club, Student Activity Council, ISTE, IIIE, NPTEL, IEI, IETE, CSI, plus IIPC, IEDC, IIC, and the Tutor Guardian (T.G.) personal counselling system.",
+      "source_url": "https://www.sistecr.ac.in/facilities/departments"
+    }
+  ],
+  "placements_and_training": {
+    "highlights": {
+      "job_offers_2025_batch": "1150+ (Sagar Group / SISTec)",
+      "placement_rate": "96%",
+      "highest_package_infosys": "21 LPA",
+      "internships": "100%",
+      "industry_mous": "30+",
+      "campus_opportunities": "200+"
+    },
+    "top_packages_2026_batch": [
+      {
+        "company": "CISCO",
+        "package_lpa": 20
+      },
+      {
+        "company": "EQ Technologic",
+        "package_lpa": 13.8
+      },
+      {
+        "company": "CSG",
+        "package_lpa": 7.5
+      },
+      {
+        "company": "TCS",
+        "package_lpa": 7
+      },
+      {
+        "company": "Ultratech",
+        "package_lpa": 6.1
+      },
+      {
+        "company": "ABSYS",
+        "package_lpa": 5.05
+      },
+      {
+        "company": "Steel Strips India",
+        "package_lpa": 5.04
+      },
+      {
+        "company": "Flairsoft Consulting",
+        "package_lpa": 5
+      }
+    ],
+    "key_recruiters": [
+      "Infosys",
+      "Accenture",
+      "Zensar",
+      "Hexaware",
+      "Amazon",
+      "CISCO",
+      "TCS",
+      "Wipro",
+      "Celebal Technologies",
+      "Sasken Technologies",
+      "Johnson Controls",
+      "AIS",
+      "Triveni"
+    ],
+    "training_programmes": [
+      "1095 Days Structured Training (Semester 1 to 6)",
+      "Campus Recruitment Training (CRT): Aptitude, GD, Personal Interviews, Mock Drives",
+      "Employability Index Card (8 professional assessments across 4 years)",
+      "SISTec Headstart, Sagar Manthan, Sagar Samarthya, Sagar Samwad, Sagar Neutron"
+    ],
+    "source_url": "https://sistece.ac.in/placements"
+  },
+  "ratibad_campus_events": [
+    "SISTec Innovation Hackathon 4.0",
+    "Sagar Euphoria 2026 Digital Dhara",
+    "SAGARIKA 2026 – Code The Change",
+    "Abhinandan Orientation Program",
+    "Raasrang Garba Mahotsav",
+    "IEEE Day Celebration",
+    "Salesforce Student Immersion Program"
+  ],
+  "custom_entries": [],
+  "exam_seating_plans": [
+    {
+      "id": "seating_mst1_cse_iot_oct2026",
+      "institute": "SISTec-E",
+      "schema_version": "1.0",
+      "document_type": "exam_seating_plan",
+      "department": "Department of CSE-Internet of Things",
+      "exam": "MST 1",
+      "exam_month_year": "October 2026",
+      "source_file": "MST 1_seating plan_oct2026.pdf",
+      "bench_ordering_note": "Bench 1 is the front seat (bottom row near the upward arrow) progressing to Bench 7 at the back (top row).",
+      "rooms": [
+        {
+          "room_no": "304",
+          "room_label": "Room No 304",
+          "semesters": [
+            "5th Sem",
+            "7th Sem"
+          ],
+          "student_count": 70,
+          "rows": [
+            {
+              "row": 1,
+              "left_column_semester": "5th Sem",
+              "right_column_semester": "7th Sem",
+              "benches": [
+                {
+                  "bench": 1,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241001"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231002"
+                  }
+                },
+                {
+                  "bench": 2,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241002"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231003"
+                  }
+                },
+                {
+                  "bench": 3,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241005"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231006"
+                  }
+                },
+                {
+                  "bench": 4,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241007"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231007"
+                  }
+                },
+                {
+                  "bench": 5,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241008"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231008"
+                  }
+                },
+                {
+                  "bench": 6,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241009"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231009"
+                  }
+                },
+                {
+                  "bench": 7,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241010"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231011"
+                  }
+                }
+              ]
+            },
+            {
+              "row": 2,
+              "left_column_semester": "5th Sem",
+              "right_column_semester": "7th Sem",
+              "benches": [
+                {
+                  "bench": 1,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241011"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231012"
+                  }
+                },
+                {
+                  "bench": 2,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241012"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231015"
+                  }
+                },
+                {
+                  "bench": 3,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241013"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231016"
+                  }
+                },
+                {
+                  "bench": 4,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241014"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231017"
+                  }
+                },
+                {
+                  "bench": 5,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241015"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231018"
+                  }
+                },
+                {
+                  "bench": 6,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241016"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231019"
+                  }
+                },
+                {
+                  "bench": 7,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241017"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231021"
+                  }
+                }
+              ]
+            },
+            {
+              "row": 3,
+              "left_column_semester": "5th Sem",
+              "right_column_semester": "7th Sem",
+              "benches": [
+                {
+                  "bench": 1,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241019"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231022"
+                  }
+                },
+                {
+                  "bench": 2,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241020"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231023"
+                  }
+                },
+                {
+                  "bench": 3,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241021"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231024"
+                  }
+                },
+                {
+                  "bench": 4,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241023"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231025"
+                  }
+                },
+                {
+                  "bench": 5,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241024"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231026"
+                  }
+                },
+                {
+                  "bench": 6,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241025"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231027"
+                  }
+                },
+                {
+                  "bench": 7,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241026"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231028"
+                  }
+                }
+              ]
+            },
+            {
+              "row": 4,
+              "left_column_semester": "5th Sem",
+              "right_column_semester": "7th Sem",
+              "benches": [
+                {
+                  "bench": 1,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241029"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231029"
+                  }
+                },
+                {
+                  "bench": 2,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241031"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231030"
+                  }
+                },
+                {
+                  "bench": 3,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241032"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231032"
+                  }
+                },
+                {
+                  "bench": 4,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241034"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231033"
+                  }
+                },
+                {
+                  "bench": 5,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241036"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231037"
+                  }
+                },
+                {
+                  "bench": 6,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241037"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231040"
+                  }
+                },
+                {
+                  "bench": 7,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241040"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231041"
+                  }
+                }
+              ]
+            },
+            {
+              "row": 5,
+              "left_column_semester": "5th Sem",
+              "right_column_semester": "7th Sem",
+              "benches": [
+                {
+                  "bench": 1,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241041"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231042"
+                  }
+                },
+                {
+                  "bench": 2,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241042"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231044"
+                  }
+                },
+                {
+                  "bench": 3,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241043"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231045"
+                  }
+                },
+                {
+                  "bench": 4,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241045"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231046"
+                  }
+                },
+                {
+                  "bench": 5,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241046"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231048"
+                  }
+                },
+                {
+                  "bench": 6,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241047"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231050"
+                  }
+                },
+                {
+                  "bench": 7,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241048"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231051"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "room_no": "212",
+          "room_label": "Room No. 212",
+          "semesters": [
+            "5th Sem",
+            "7th Sem"
+          ],
+          "student_count": 20,
+          "rows": [
+            {
+              "row": 1,
+              "left_column_semester": "5th Sem",
+              "right_column_semester": "7th Sem",
+              "benches": [
+                {
+                  "bench": 1,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241049"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231053"
+                  }
+                },
+                {
+                  "bench": 2,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241051"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231054"
+                  }
+                },
+                {
+                  "bench": 3,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241052"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231055"
+                  }
+                },
+                {
+                  "bench": 4,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241053"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231056"
+                  }
+                },
+                {
+                  "bench": 5,
+                  "left_seat": {
+                    "semester": "5th Sem",
+                    "enrollment_no": "0536IO241055"
+                  },
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231057"
+                  }
+                },
+                {
+                  "bench": 6,
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231058"
+                  }
+                },
+                {
+                  "bench": 7,
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231060"
+                  }
+                }
+              ]
+            },
+            {
+              "row": 2,
+              "left_column_semester": null,
+              "right_column_semester": "7th Sem",
+              "benches": [
+                {
+                  "bench": 1,
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231061"
+                  }
+                },
+                {
+                  "bench": 2,
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231062"
+                  }
+                },
+                {
+                  "bench": 3,
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231063"
+                  }
+                },
+                {
+                  "bench": 4,
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231064"
+                  }
+                },
+                {
+                  "bench": 5,
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231065"
+                  }
+                },
+                {
+                  "bench": 6,
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231066"
+                  }
+                },
+                {
+                  "bench": 7,
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0536IO231067"
+                  }
+                }
+              ]
+            },
+            {
+              "row": 3,
+              "left_column_semester": null,
+              "right_column_semester": "7th Sem",
+              "benches": [
+                {
+                  "bench": 1,
+                  "right_seat": {
+                    "semester": "7th Sem",
+                    "enrollment_no": "0537CS231135"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "room_no": "305",
+          "room_label": "Room No. 305",
+          "semesters": [
+            "3rd Sem"
+          ],
+          "seating_mode": "enrollment_number_wise",
+          "enrollment_range": {
+            "start": "0536IO251001",
+            "end": "0536IO251052"
+          },
+          "note": "All 3rd semester students will be seating Enrollment No wise in Room No 305"
+        }
+      ],
+      "enrollment_lookup": {
+        "0536IO231002": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 1,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231003": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 2,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231006": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 3,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231007": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 4,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231008": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 5,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231009": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 6,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231011": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 7,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231012": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 1,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231015": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 2,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231016": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 3,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231017": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 4,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231018": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 5,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231019": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 6,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231021": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 7,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231022": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 1,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231023": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 2,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231024": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 3,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231025": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 4,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231026": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 5,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231027": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 6,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231028": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 7,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231029": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 1,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231030": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 2,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231032": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 3,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231033": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 4,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231037": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 5,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231040": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 6,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231041": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 7,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231042": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 1,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231044": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 2,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231045": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 3,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231046": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 4,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231048": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 5,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231050": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 6,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231051": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 7,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231053": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 1,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231054": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 2,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231055": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 3,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231056": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 4,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231057": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 5,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231058": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 6,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231060": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 7,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231061": {
+          "room": "Room No. 212",
+          "row": 2,
+          "bench": 1,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231062": {
+          "room": "Room No. 212",
+          "row": 2,
+          "bench": 2,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231063": {
+          "room": "Room No. 212",
+          "row": 2,
+          "bench": 3,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231064": {
+          "room": "Room No. 212",
+          "row": 2,
+          "bench": 4,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231065": {
+          "room": "Room No. 212",
+          "row": 2,
+          "bench": 5,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231066": {
+          "room": "Room No. 212",
+          "row": 2,
+          "bench": 6,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO231067": {
+          "room": "Room No. 212",
+          "row": 2,
+          "bench": 7,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        },
+        "0536IO241001": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 1,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241002": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 2,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241005": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 3,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241007": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 4,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241008": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 5,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241009": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 6,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241010": {
+          "room": "Room No 304",
+          "row": 1,
+          "bench": 7,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241011": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 1,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241012": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 2,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241013": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 3,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241014": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 4,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241015": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 5,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241016": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 6,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241017": {
+          "room": "Room No 304",
+          "row": 2,
+          "bench": 7,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241019": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 1,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241020": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 2,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241021": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 3,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241023": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 4,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241024": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 5,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241025": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 6,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241026": {
+          "room": "Room No 304",
+          "row": 3,
+          "bench": 7,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241029": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 1,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241031": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 2,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241032": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 3,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241034": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 4,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241036": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 5,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241037": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 6,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241040": {
+          "room": "Room No 304",
+          "row": 4,
+          "bench": 7,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241041": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 1,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241042": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 2,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241043": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 3,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241045": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 4,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241046": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 5,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241047": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 6,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241048": {
+          "room": "Room No 304",
+          "row": 5,
+          "bench": 7,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241049": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 1,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241051": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 2,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241052": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 3,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241053": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 4,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0536IO241055": {
+          "room": "Room No. 212",
+          "row": 1,
+          "bench": 5,
+          "seat_side": "left",
+          "semester": "5th Sem"
+        },
+        "0537CS231135": {
+          "room": "Room No. 212",
+          "row": 3,
+          "bench": 1,
+          "seat_side": "right",
+          "semester": "7th Sem"
+        }
+      }
+    }
+  ],
+  "contact_and_admission_directory": {
+    "source_page_title": "Top Engineering Colleges in Bhopal 2025 | Contact for Admission - SISTec",
+    "source_url": "https://www.sistec.ac.in/contact",
+    "campus": "SISTec Ratibad Campus",
+    "address": "Sikandrabad, Near Ratibad, Bhadbhada Road, Bhopal (M.P.) 462044",
+    "admission_helpline": "+91 9109975760",
+    "reception_helplines": [
+      "+91 7389609155",
+      "+91 8871999122"
+    ],
+    "emails": {
+      "admissions": "admissions@sistec.ac.in",
+      "placements": "grouphead.crm@sistec.ac.in",
+      "sistecr_exam_cell_and_verification": "sistecr.examcell@sistec.ac.in",
+      "sistece_exam_cell_and_verification": "sistece.examcell@sistec.ac.in"
+    },
+    "streams_overview": {
+      "engineering": "Industry-oriented education preparing engineering professionals across core and interdisciplinary streams.",
+      "pharmacy": "In-depth pharmaceutical industry education with modern laboratory workings (SIPTec-R at Ratibad).",
+      "management": "Business administration and management studies (BBA at SISTec-R)."
+    },
+    "note": "Gandhi Nagar campus contact details from sistec.ac.in/contact were intentionally filtered out to keep this database strictly Ratibad-only."
+  }
+}

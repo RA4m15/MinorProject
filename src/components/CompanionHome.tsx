@@ -11,7 +11,9 @@ import {
   CallReceptionModal,
 } from './NavigationModals';
 import { playSensoryTone, speakLumiLine } from '../utils/sensoryAudio';
-import { generateGeminiResponse } from '../utils/geminiApi';
+import { generateRagAwareResponse } from '../utils/geminiApi';
+import { RagMatch } from '../utils/collegeRagDb';
+import { RagKnowledgeModal } from './RagKnowledgeModal';
 
 interface CompanionHomeProps {
   session: UserSession;
@@ -62,8 +64,8 @@ const QUICK_ACTIONS_BY_LANG: Record<'hi' | 'default', Array<{ icon: string; titl
 };
 
 const SUGGESTIONS_BY_LANG: Record<'hi' | 'default', string[]> = {
-  hi: ['हीरो कॉपी बनाएं', 'कंसिस्टेंसी चेक करें', 'स्प्रिंट प्लान करें'],
-  default: ['Brainstorm hero copy', 'Check consistency', 'Plan sprint'],
+  hi: ['SISTec-R के प्रिंसिपल कौन हैं?', 'हाईएस्ट प्लेसमेंट पैकेज क्या है?', 'रिसेप्शन फोन नंबर बताओ'],
+  default: ['Who is Principal of SISTec-R?', 'Find seat 0536IO241001', 'Highest placement package?'],
 };
 
 export const CompanionHome: React.FC<CompanionHomeProps> = ({
@@ -87,6 +89,8 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
   const [activeNavModal, setActiveNavModal] = useState<NavTab | 'call' | null>(null);
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [unreadNoticesCount, setUnreadNoticesCount] = useState(2);
+  const [isRagModalOpen, setIsRagModalOpen] = useState(false);
+  const [lastRagMatches, setLastRagMatches] = useState<RagMatch[]>([]);
 
   const currentLang: SpeechLanguage = sensoryPrefs.speechLanguage || 'auto';
   const isHindiMode = currentLang === 'hi';
@@ -203,10 +207,10 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
     window.setTimeout(() => setMascotMood('happy'), 1200);
   };
 
-  // Submit Prompt with real-time Gemini AI intelligence + ElevenLabs voice conversion
-  const handleSendMessage = async (e?: React.FormEvent) => {
+  // Submit Prompt with College RAG DB grounding + Gemini AI + ElevenLabs voice conversion
+  const handleSendMessage = async (e?: React.FormEvent, overrideQuery?: string) => {
     if (e) e.preventDefault();
-    const query = inputQuery.trim();
+    const query = (overrideQuery !== undefined ? overrideQuery : inputQuery).trim();
     if (!query) return;
 
     playSensoryTone('success', sensoryPrefs);
@@ -228,6 +232,7 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
       onUpdateSensoryPrefs?.({ ...sensoryPrefs, speechLanguage: 'hi' });
       const reply =
         'बिल्कुल! अब से मैं आपसे हिन्दी में बात करूँगा। आप मुझसे कोई भी सवाल पूछ सकते हैं।';
+      setLastRagMatches([]);
       setSpeechText(reply);
       speakLumiLine(
         reply,
@@ -253,6 +258,7 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
     ) {
       onUpdateSensoryPrefs?.({ ...sensoryPrefs, speechLanguage: 'en-IN' });
       const reply = 'Sure! I have switched to Indian English accent. How can I assist you?';
+      setLastRagMatches([]);
       setSpeechText(reply);
       speakLumiLine(
         reply,
@@ -270,28 +276,30 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
     }
 
     try {
-      // 1. Generate answer using Google Gemini AI
-      const geminiReply = await generateGeminiResponse(query, {
+      // 1. Retrieve from College RAG DB + generate grounded answer
+      const { text: lumiReply, rag } = await generateRagAwareResponse(query, {
         userName: firstName,
         language: currentLang,
         apiKey: sensoryPrefs.geminiApiKey,
         conversationHistory: history,
       });
 
+      setLastRagMatches(rag.isCollegeQuery ? rag.matches : []);
+
       // 2. Track conversation memory
       setHistory((prev) => [
         ...prev.slice(-6),
         { role: 'user', text: query },
-        { role: 'model', text: geminiReply },
+        { role: 'model', text: lumiReply },
       ]);
 
       // 3. Render answer
-      setSpeechText(geminiReply);
+      setSpeechText(lumiReply);
 
       // 4. ElevenLabs converts Lumi's response directly into speech
-      const isReplyHindi = /[\u0900-\u097F]/.test(geminiReply) || currentLang === 'hi';
+      const isReplyHindi = /[\u0900-\u097F]/.test(lumiReply) || currentLang === 'hi';
       speakLumiLine(
-        geminiReply,
+        lumiReply,
         sensoryPrefs,
         () => {
           setMascotMood('speaking');
@@ -303,7 +311,7 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
         }
       );
     } catch (err) {
-      console.warn('Error during Gemini or voice processing:', err);
+      console.warn('Error during AI or voice processing:', err);
       const fallbackReply = `Namaste ${firstName}! I processed your query: "${query}". How can I assist further?`;
       setSpeechText(fallbackReply);
       speakLumiLine(
@@ -357,10 +365,7 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
 
   // Direct ask Lumi from modal
   const handleAskLumiFromModal = (promptText: string) => {
-    setInputQuery(promptText);
-    setTimeout(() => {
-      handleSendMessage();
-    }, 100);
+    handleSendMessage(undefined, promptText);
   };
 
   // Read notice aloud
@@ -381,9 +386,9 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
   };
 
   // Block interaction feedback (Lumi can react playfully to mining / swords)
-  const handleBlockInteract = (name: string, action: string) => {
+  const handleBlockInteract = (_name: string, _action: string) => {
     playSensoryTone('tap', sensoryPrefs);
-    setMascotMood('surprised');
+    setMascotMood('curious');
     setTimeout(() => setMascotMood('happy'), 1500);
   };
 
@@ -441,6 +446,20 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
 
           {/* Right Controls */}
           <div className="flex items-center gap-2">
+            {/* College RAG DB Inspector Button */}
+            <button
+              type="button"
+              onClick={() => {
+                playSensoryTone('tap', sensoryPrefs);
+                setIsRagModalOpen(true);
+              }}
+              title="Explore SISTec Ratibad College RAG Database"
+              className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/10 hover:bg-primary/20 transition text-[11px] font-semibold text-primary cursor-pointer border border-primary/20"
+            >
+              <span className="material-symbols-outlined text-[14px]">database</span>
+              <span className="hidden sm:inline">College DB</span>
+            </button>
+
             {/* Quick Language / Accent Switcher */}
             <button
               type="button"
@@ -540,27 +559,41 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
           {/* Speech Response Bubble */}
           <div className="w-full mt-3 bg-surface-container-lowest rounded-2xl p-4 sm:p-5 shadow-sm border border-outline-variant/30 relative">
             {/* Lumi Response Identity Header */}
-            <div className="flex items-center gap-1.5 mb-2 text-xs font-semibold text-primary">
-              <span
-                className={`w-2 h-2 rounded-full bg-primary ${
-                  mascotMood === 'thinking'
-                    ? 'animate-ping'
+            <div className="flex items-center justify-between gap-2 mb-2">
+              <div className="flex items-center gap-1.5 text-xs font-semibold text-primary">
+                <span
+                  className={`w-2 h-2 rounded-full bg-primary ${
+                    mascotMood === 'thinking'
+                      ? 'animate-ping'
+                      : mascotMood === 'speaking'
+                      ? 'animate-pulse'
+                      : ''
+                  }`}
+                />
+                <span>
+                  {mascotMood === 'thinking'
+                    ? isHindiMode
+                      ? 'Lumi सोच रहा है...'
+                      : 'Lumi is thinking...'
                     : mascotMood === 'speaking'
-                    ? 'animate-pulse'
-                    : ''
-                }`}
-              />
-              <span>
-                {mascotMood === 'thinking'
-                  ? isHindiMode
-                    ? 'Lumi सोच रहा है...'
-                    : 'Lumi is thinking...'
-                  : mascotMood === 'speaking'
-                  ? isHindiMode
-                    ? 'Lumi जवाब दे रहा है...'
-                    : 'Lumi answering'
-                  : 'Lumi'}
-              </span>
+                    ? isHindiMode
+                      ? 'Lumi जवाब दे रहा है...'
+                      : 'Lumi answering'
+                    : 'Lumi'}
+                </span>
+              </div>
+
+              {lastRagMatches.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setIsRagModalOpen(true)}
+                  className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container/35 hover:bg-secondary-container/55 text-secondary text-[10px] font-bold border border-secondary/20 transition cursor-pointer"
+                  title="Click to inspect retrieved College RAG Database records"
+                >
+                  <span className="material-symbols-outlined text-[12px]">database</span>
+                  <span>Campus RAG ({lastRagMatches.length})</span>
+                </button>
+              )}
             </div>
             <p className="text-sm sm:text-base leading-relaxed text-on-surface">{speechText}</p>
 
@@ -755,6 +788,13 @@ export const CompanionHome: React.FC<CompanionHomeProps> = ({
         isOpen={activeNavModal === 'call'}
         onClose={() => setActiveNavModal(null)}
         onLumiPrompt={handleAskLumiFromModal}
+      />
+
+      <RagKnowledgeModal
+        isOpen={isRagModalOpen}
+        onClose={() => setIsRagModalOpen(false)}
+        onAskLumi={handleAskLumiFromModal}
+        lastMatchedSources={lastRagMatches}
       />
     </div>
   );

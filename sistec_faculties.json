@@ -1,0 +1,1607 @@
+{
+  "source_url": "https://sistec.ac.in/faculties",
+  "institution": "Sagar Institute of Science and Technology (SISTec)",
+  "total_faculties": 197,
+  "total_hods": 17,
+  "campuses": [
+    "SIPTec",
+    "SIPTec-RB",
+    "SISTec-GN",
+    "SISTec-MBA",
+    "SISTec-RB"
+  ],
+  "departments": [
+    "BBA",
+    "CE",
+    "CSE",
+    "CSE-AIDS",
+    "CSE-AIML",
+    "CSE-CS",
+    "CSE-IOT",
+    "ECE",
+    "EE",
+    "EX",
+    "FYE",
+    "MBA",
+    "ME",
+    "Pharmacy"
+  ],
+  "faculties": [
+    {
+      "id": 1,
+      "name": "Dr. Arnav Anuj Kasar",
+      "designation": "Associate Professor",
+      "is_hod": true,
+      "campus": "SISTec-GN",
+      "department": "CE"
+    },
+    {
+      "id": 2,
+      "name": "Mr. Arvind Kumar Jain",
+      "designation": "Assistant Professor",
+      "is_hod": true,
+      "campus": "SISTec-RB",
+      "department": "CSE-IOT"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Ashish K. Singhal",
+      "designation": "Associate Professor",
+      "is_hod": true,
+      "campus": "SISTec-RB",
+      "department": "EE"
+    },
+    {
+      "id": 4,
+      "name": "Mr. Harvinder Singh Saluja",
+      "designation": "Assistant Professor",
+      "is_hod": true,
+      "campus": "SISTec-RB",
+      "department": "ECE"
+    },
+    {
+      "id": 5,
+      "name": "Ms. Khushbu Agarwal",
+      "designation": "Assistant Professor",
+      "is_hod": true,
+      "campus": "SISTec-RB",
+      "department": "BBA"
+    },
+    {
+      "id": 6,
+      "name": "Dr. Kshitij Yugbodh",
+      "designation": "Associate Professor",
+      "is_hod": true,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 7,
+      "name": "Mr. Nargish Gupta",
+      "designation": "Assistant Professor & HOD",
+      "is_hod": true,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 8,
+      "name": "Dr. Neha Jain",
+      "designation": "Professor",
+      "is_hod": true,
+      "campus": "SISTec-MBA",
+      "department": "MBA"
+    },
+    {
+      "id": 9,
+      "name": "Ms. Nidhi Ojha",
+      "designation": "Assistant Professor",
+      "is_hod": true,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 10,
+      "name": "Dr. Nikhlesh Pathik",
+      "designation": "Associate Professor",
+      "is_hod": true,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 11,
+      "name": "Dr. Pranjali Bisht",
+      "designation": "Professor",
+      "is_hod": true,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 12,
+      "name": "Dr. Priyanka Bhatele",
+      "designation": "Associate Professor",
+      "is_hod": true,
+      "campus": "SISTec-RB",
+      "department": "CSE-AIML"
+    },
+    {
+      "id": 13,
+      "name": "Mr. Rahul Shrivastava",
+      "designation": "Assistant Professor",
+      "is_hod": true,
+      "campus": "SISTec-GN",
+      "department": "ECE"
+    },
+    {
+      "id": 14,
+      "name": "Dr. Ravishanker V. Choudri",
+      "designation": "Professor",
+      "is_hod": true,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 15,
+      "name": "Dr. Sudeshna Ghosh",
+      "designation": "Associate Professor",
+      "is_hod": true,
+      "campus": "SISTec-GN",
+      "department": "EX"
+    },
+    {
+      "id": 16,
+      "name": "Dr. Swajit Singh Goud",
+      "designation": "Associate Professor",
+      "is_hod": true,
+      "campus": "SISTec-RB",
+      "department": "CE"
+    },
+    {
+      "id": 17,
+      "name": "Dr. Vasima Khan",
+      "designation": "Associate Professor",
+      "is_hod": true,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 18,
+      "name": "Dr. Aakansha Jain",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "EX"
+    },
+    {
+      "id": 19,
+      "name": "Mr. Abdullah Dar",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 20,
+      "name": "Ms. Abha Pal",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 21,
+      "name": "Mr. Abhishek Ahirwar",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 22,
+      "name": "Mr. Abhishek Dubey",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE-IOT"
+    },
+    {
+      "id": 23,
+      "name": "Mr. Abhuday Tripathi",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 24,
+      "name": "Mr. Adarsh Sharma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 25,
+      "name": "Mr. Ajit Kumar Shrivastava",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 26,
+      "name": "Mr. Akhilesh Sharma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CE"
+    },
+    {
+      "id": 27,
+      "name": "Ms. Akshada Kulkarni",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 28,
+      "name": "Ms. Alisha Hashmi",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-MBA",
+      "department": "MBA"
+    },
+    {
+      "id": 29,
+      "name": "Dr. Alka Singh",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SIPTec-RB",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 30,
+      "name": "Mr. Amit Dubey",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 31,
+      "name": "Mr. Amit Swami",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 32,
+      "name": "Ms. Anita Tandan",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 33,
+      "name": "Mr. Ankit Chourasia",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "EX"
+    },
+    {
+      "id": 34,
+      "name": "Mr. Ankit Diwan",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SIPTec",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 35,
+      "name": "Ms. Ankita Verma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CE"
+    },
+    {
+      "id": 36,
+      "name": "Mr. Ankur Saxena",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 37,
+      "name": "Mr. Anoop Tiwari",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ECE"
+    },
+    {
+      "id": 38,
+      "name": "Mr. Anshul Sarawagi",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 39,
+      "name": "Dr. Anuj Kumar Pal",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 40,
+      "name": "Ms. Anupriya Shrivastava",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ECE"
+    },
+    {
+      "id": 41,
+      "name": "Ms. Anuradha Mangal",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 42,
+      "name": "Mr. Anurag Chaturvedi",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE-AIML"
+    },
+    {
+      "id": 43,
+      "name": "Mr. Ashish Dixit",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 44,
+      "name": "Mr. Ashish Kumar Patel",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 45,
+      "name": "Dr. Ashish Kumar Shrivastava",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 46,
+      "name": "Dr. Ashish Mishra",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-MBA",
+      "department": "MBA"
+    },
+    {
+      "id": 47,
+      "name": "Mr. Ashish Parkhe",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 48,
+      "name": "Dr. Ashish Sinha",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 49,
+      "name": "Dr. Ashutosh Singh Raghuwanshi",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 50,
+      "name": "Ms. Avni Vaidya",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "BBA"
+    },
+    {
+      "id": 51,
+      "name": "Mr. Bablu Mansuri",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CE"
+    },
+    {
+      "id": 52,
+      "name": "Dr. Bhavana Gupta",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 53,
+      "name": "Ms. Bhavana Verma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 54,
+      "name": "Ms. Bhavna Soni",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 55,
+      "name": "Mr. Bhoopendra Singh",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 56,
+      "name": "Mr. Bittu Raj",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE-IOT"
+    },
+    {
+      "id": 57,
+      "name": "Dr. Brajraj Singh Chauhan",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 58,
+      "name": "Mr. Brij Mohan Sharma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 59,
+      "name": "Mr. C.K. Pardhi",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 60,
+      "name": "Dr. Darsha Panwar",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 61,
+      "name": "Dr. Deepa Gianchandani",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ECE"
+    },
+    {
+      "id": 62,
+      "name": "Ms. Deepika Mishra",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 63,
+      "name": "Ms. Deepika Rajput",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 64,
+      "name": "Ms. Deepti Jain",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 65,
+      "name": "Ms. Deepti Malviya",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ECE"
+    },
+    {
+      "id": 66,
+      "name": "Mr. Devendra Mehra",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ECE"
+    },
+    {
+      "id": 67,
+      "name": "Mr. Dharmendra Narayan Jha",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE-IOT"
+    },
+    {
+      "id": 68,
+      "name": "Mr. Dharmendra Sharma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 69,
+      "name": "Mr. Dheeaj Namdev",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 70,
+      "name": "Ms. Disha Mohane",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 71,
+      "name": "Ms. Divyansha Jeengar",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 72,
+      "name": "Ms. Diyanshi Matani",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "MBA"
+    },
+    {
+      "id": 73,
+      "name": "Dr. Farhan Beg",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 74,
+      "name": "Mr. Gajendra Gayakwad",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 75,
+      "name": "Dr. Garima Mathur",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 76,
+      "name": "Mr. Gufran Ahmed",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 77,
+      "name": "Mr. Hariom Solanki",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ECE"
+    },
+    {
+      "id": 78,
+      "name": "Mr. Himanshu Yadav",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 79,
+      "name": "Mr. Iqbal Hafeez Khan",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CE"
+    },
+    {
+      "id": 80,
+      "name": "Mr. Jai Mungi",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 81,
+      "name": "Dr. Jyotika James",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-MBA",
+      "department": "MBA"
+    },
+    {
+      "id": 82,
+      "name": "Mr. Kalka Verma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 83,
+      "name": "Mr. Kaushal Kishore Sharma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE-AIML"
+    },
+    {
+      "id": 84,
+      "name": "Mr. Kaushal Nayak",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "EX"
+    },
+    {
+      "id": 85,
+      "name": "Ms. Kirti Sahu",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 86,
+      "name": "Ms. KLSD Shireesha",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 87,
+      "name": "Dr. Komal Tahiliani",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 88,
+      "name": "Mr. Kuldeep Chourasia",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 89,
+      "name": "Dr. Madhu Shrivastava",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 90,
+      "name": "Ms. Madhuri Walia",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 91,
+      "name": "Dr. Manish Dubey",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CE"
+    },
+    {
+      "id": 92,
+      "name": "Dr. Manish Yadav",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "EE"
+    },
+    {
+      "id": 93,
+      "name": "Mr. Mayank Kurchaniya",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 94,
+      "name": "Ms. Mayuri Chourey",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 95,
+      "name": "Ms. Mayuri Soni",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 96,
+      "name": "Mr. Md. Abdullah",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ECE"
+    },
+    {
+      "id": 97,
+      "name": "Dr. Megha Jain",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CE"
+    },
+    {
+      "id": 98,
+      "name": "Ms. Meha Shrivastava",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ECE"
+    },
+    {
+      "id": 99,
+      "name": "Mr. Mohit Sahu",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CE"
+    },
+    {
+      "id": 100,
+      "name": "Mr. Mousam Sharma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 101,
+      "name": "Mr. Mr. Arihant Jain",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 102,
+      "name": "Dr. Munira Bano",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 103,
+      "name": "Mr. Musharraf Ansari",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SIPTec-RB",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 104,
+      "name": "Ms. Muskan Samaiya",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SIPTec-RB",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 105,
+      "name": "Dr. Mythily Mahalingam",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 106,
+      "name": "Ms. Namrata Talegaonkar",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "EE"
+    },
+    {
+      "id": 107,
+      "name": "Dr. Narender Kumar",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 108,
+      "name": "Mr. Narendra Ahirwar",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 109,
+      "name": "Dr. Neelesh Shrivastava",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 110,
+      "name": "Ms. Neha Shukla",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SIPTec-RB",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 111,
+      "name": "Ms. Nileshwari Yadav",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "MBA"
+    },
+    {
+      "id": 112,
+      "name": "Dr. Nipun Agrawal",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-MBA",
+      "department": "MBA"
+    },
+    {
+      "id": 113,
+      "name": "Mr. Nirbhay Singh",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 114,
+      "name": "Mr. Nishikant Singh",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE-AIML"
+    },
+    {
+      "id": 115,
+      "name": "Mr. Nitin Jain",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 116,
+      "name": "Mr. Nitin Kumar Sahu",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 117,
+      "name": "Mr. Nitin Malviya",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 118,
+      "name": "Mr. P. Ram Naresh",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 119,
+      "name": "Dr. Palak Jain",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "MBA"
+    },
+    {
+      "id": 120,
+      "name": "Mr. Pankaj Patidar",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 121,
+      "name": "Mr. Parikkshit Malviya",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 122,
+      "name": "Mr. Pawan Kumar Yadav",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 123,
+      "name": "Ms. Poonam Rai",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 124,
+      "name": "Mr. Poornima Jeriya",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 125,
+      "name": "Mr. Pramod Gour",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CE"
+    },
+    {
+      "id": 126,
+      "name": "Dr. Pramod Kumar Patel",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ECE"
+    },
+    {
+      "id": 127,
+      "name": "Dr. Pranoti Kavimandan",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 128,
+      "name": "Mr. Prasant Kumar",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ECE"
+    },
+    {
+      "id": 129,
+      "name": "Ms. Pratima Gangwar",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "EX"
+    },
+    {
+      "id": 130,
+      "name": "Dr. Preeti Khare",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 131,
+      "name": "Ms. Priyanka Chouhan",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 132,
+      "name": "Ms. Priyanka Saxena",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE-AIML"
+    },
+    {
+      "id": 133,
+      "name": "Mr. Priyanshu Prakash",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 134,
+      "name": "Ms. Purvansha Jadam",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 135,
+      "name": "Mr. Pushkar Dwivedi",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 136,
+      "name": "Mr. Pushpendra Singh",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 137,
+      "name": "Mr. Pushpraj Singh",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 138,
+      "name": "Mr. Rahul Sen",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CE"
+    },
+    {
+      "id": 139,
+      "name": "Mr. Rajeev Thakur",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 140,
+      "name": "Mr. Rameez Ali",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 141,
+      "name": "Dr. Rashmi Sharma",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "EE"
+    },
+    {
+      "id": 142,
+      "name": "Mr. Ritesh Dhiman",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ECE"
+    },
+    {
+      "id": 143,
+      "name": "Mr. Rohit Bansal",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 144,
+      "name": "Dr. Rohit Singh Patel",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CE"
+    },
+    {
+      "id": 145,
+      "name": "Ms. Ruchi Jain",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 146,
+      "name": "Dr. Ruchin Kacker",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 147,
+      "name": "Ms. Rushali Somnani",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 148,
+      "name": "Dr. Sachin Kalraiya",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ECE"
+    },
+    {
+      "id": 149,
+      "name": "Mr. Sachin Malviya",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 150,
+      "name": "Mr. Sachin Singh Jat",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CE"
+    },
+    {
+      "id": 151,
+      "name": "Ms. Sadaf Hussaini",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 152,
+      "name": "Mr. Sajid Khan",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 153,
+      "name": "Mr. Samrat Ghosh",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ECE"
+    },
+    {
+      "id": 154,
+      "name": "Mr. Sandeep Sahu",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 155,
+      "name": "Mr. Sandip Kumar Singh",
+      "designation": "Teaching Associate",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE-AIML"
+    },
+    {
+      "id": 156,
+      "name": "Dr. Sanjay Chhalotre",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 157,
+      "name": "Dr. Sanjay Kumar Singh",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ME"
+    },
+    {
+      "id": 158,
+      "name": "Mr. Sanjeev Gupta",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ME"
+    },
+    {
+      "id": 159,
+      "name": "Dr. Sarika Jain",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 160,
+      "name": "Dr. Saurabh Mandloi",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 161,
+      "name": "Dr. Sfurti A. Verma",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 162,
+      "name": "Ms. Shadma Khan",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "EX"
+    },
+    {
+      "id": 163,
+      "name": "Dr. Sheetal Gupta",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 164,
+      "name": "Dr. Shiv Kumar Singh",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 165,
+      "name": "Mr. Shiva Goyal",
+      "designation": "Lab Assistant",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 166,
+      "name": "Ms. Shivangi Thakur",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 167,
+      "name": "Ms. Shivani Saxena",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 168,
+      "name": "Ms. Shreya Geetey",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 169,
+      "name": "Mr. Shubham Shaligram Bunde",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 170,
+      "name": "Ms. Shumali Gupta",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 171,
+      "name": "Dr. Shweta Singh",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE"
+    },
+    {
+      "id": 172,
+      "name": "Mr. Siddharth Singh Parihar",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "ECE"
+    },
+    {
+      "id": 173,
+      "name": "Ms. Sonali Rai",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CE"
+    },
+    {
+      "id": 174,
+      "name": "Ms. Sonali Zunke",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-AIDS"
+    },
+    {
+      "id": 175,
+      "name": "Mr. Subinoy Roy",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "EE"
+    },
+    {
+      "id": 176,
+      "name": "Dr. Sujata Gupta",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "EE"
+    },
+    {
+      "id": 177,
+      "name": "Dr. Sumit Kumar Dekate",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 178,
+      "name": "Mr. Sunil Kumar Raghuwanshi",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ECE"
+    },
+    {
+      "id": 179,
+      "name": "Dr. Sunil Yagnik",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 180,
+      "name": "Mr. Sunny Prajapati",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 181,
+      "name": "Mr. Suraj Kumar Sahu",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 182,
+      "name": "Ms. Teena Patidar",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 183,
+      "name": "Dr. Tina Sachdeva",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-MBA",
+      "department": "MBA"
+    },
+    {
+      "id": 184,
+      "name": "Ms. Trapti Shrivastava",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SIPTec",
+      "department": "Pharmacy"
+    },
+    {
+      "id": 185,
+      "name": "Dr. Vandana Rai",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE-AIML"
+    },
+    {
+      "id": 186,
+      "name": "Dr. Vasudev Thakre",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 187,
+      "name": "Ms. Vasudha Sharma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 188,
+      "name": "Ms. Veena Singh",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 189,
+      "name": "Dr. Vibha Shrivastava",
+      "designation": "Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 190,
+      "name": "Mr. Vineet Kumar Gupta",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "CSE"
+    },
+    {
+      "id": 191,
+      "name": "Dr. Vivek Gautam",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 192,
+      "name": "Ms. Yasha Jha",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "FYE"
+    },
+    {
+      "id": 193,
+      "name": "Ms. Yatharth Jain",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "MBA"
+    },
+    {
+      "id": 194,
+      "name": "Mr. Yogesh Kumar Sharma",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-GN",
+      "department": "CSE-CS"
+    },
+    {
+      "id": 195,
+      "name": "Dr. Yogesh Shrivastava",
+      "designation": "Associate Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "ECE"
+    },
+    {
+      "id": 196,
+      "name": "Ms. Yogita Kushwah",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SISTec-RB",
+      "department": "FYE"
+    },
+    {
+      "id": 197,
+      "name": "Mr. Zahoor Ahmed",
+      "designation": "Assistant Professor",
+      "is_hod": false,
+      "campus": "SIPTec-RB",
+      "department": "Pharmacy"
+    }
+  ]
+}
